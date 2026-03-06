@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1> How much of a Potterhead are you? </h1>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFEK9w9E1aFsI9Vwts1PqV9GUmQgRqD9r7LA&s">
+<progress id="prog" value="0" max="6"></progress>
+ <form id="harry-quiz">
+<fieldset>
+ <legend>What is the name of the school Harry attends?</legend>
+<input type="radio" name="q1" value="w"> Beauxbatons
+<input type="radio" name="q1" value="w"> Durmstrang
+<input type="radio" name="q1" value="w"> Ilvermorny
+<input type="radio" name="q1" value="c"> Hogwarts
+</fieldset>
+<fieldset>
+<legend>Who is Harry Potter’s best friend with red hair?</legend>
+<input type="radio" name="q2" value="w"> Draco
+<input type="radio" name="q2" value="c"> Ron
+<input type="radio" name="q2" value="w"> Cedric
+<input type="radio" name="q2" value="w"> Neville
+</fieldset>
+<fieldset>
+<legend>What is the magical sport played on flying broomsticks?</legend>
+<input type="radio" name="q3" value="c"> Quidditch
+<input type="radio" name="q3" value="w"> Wizard Ball
+<input type="radio" name="q3" value="w"> Spell Run
+<input type="radio" name="q3" value="w"> Magic Fly
+</fieldset>
+<fieldset>
+<legend>Who is the main villain in the series?</legend>
+<input type="radio" name="q4" value="w"> Bellatrix Lestrange
+<input type="radio" name="q4" value="w"> Lucius Malfoy
+<input type="radio" name="q4" value="c"> Lord Voldemort
+<input type="radio" name="q4" value="w"> Gilderoy Lockhart
+</fieldset>
+<fieldset>
+<legend>What is the name of Harry Potter’s owl?</legend>
+<input type="radio" name="q5" value="w"> Scabbers
+<input type="radio" name="q5" value="c"> Hedwig
+<input type="radio" name="q5" value="w"> Crookshanks
+<input type="radio" name="q5" value="w"> Nagini
+</fieldset>
+<fieldset>
+<legend>What is the name of the train that takes students to Hogwarts?</legend>
+<input type="radio" name="q6" value="w"> Wizard Express
+<input type="radio" name="q6" value="w"> Magic Train
+<input type="radio" name="q6" value="w"> Dragon Line
+<input type="radio" name="q6" value="c"> Hogwarts Express
+</fieldset>
+<button type="button" onclick="checkAnswers()">Submit Result</button>
+</form>
+<dialog id="modal">
+<p>Your Final Score: <output id="out"></output>/6</p>
+<button onclick="window.location.reload()">Start Again</button>
+</dialog>
+<audio id="bg-music" src="submit.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>
